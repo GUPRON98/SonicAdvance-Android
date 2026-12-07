@@ -1,0 +1,10 @@
+MIDlet-Name: Sonic Advance
+Manifest-Version: 1.0
+Created-By: 1.4.2_10 (Sun Microsystems Inc.)
+MicroEdition-Configuration: CLDC-1.0
+MIDlet-Icon: /icon.png
+MIDlet-Vendor: [ANDREW-LVIV] / Gameloft SA
+MIDlet-1: Sonic Advance, /icon.png, GloftSOAD
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Version: 1.3.5
+MIDlet-Info-URL: http://andrew-lviv.net
